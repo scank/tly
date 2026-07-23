@@ -1,0 +1,6 @@
+STM32F1_ICM42688_ANGLE_IIC  为IIC带姿态解算，标准库
+ICM42688_官方驱动移植 使用官方库
+STM32F4_ICM42688_HAL F4 HAL库SPI/IIC可切换
+
+注意：AD0引脚悬空，如果使用IIC，则此引脚一定要接高电平或者地
+
