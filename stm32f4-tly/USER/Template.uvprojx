@@ -336,7 +336,7 @@
               <MiscControls></MiscControls>
               <Define>STM32F40_41xxx,USE_STDPERIPH_DRIVER</Define>
               <Undefine></Undefine>
-              <IncludePath>..\CORE;..\SYSTEM\delay;..\SYSTEM\sys;..\SYSTEM\usart;..\USER;..\FWLIB\inc;..\HARDWARE\DS18B20;..\HARDWARE\LED;..\HARDWARE\IIC;..\HARDWARE\SPI;..\HARDWARE\ICM42688</IncludePath>
+              <IncludePath>..\CORE;..\SYSTEM\delay;..\SYSTEM\sys;..\SYSTEM\usart;..\USER;..\FWLIB\inc;..\HARDWARE\DS18B20;..\HARDWARE\LED;..\HARDWARE\IIC;..\HARDWARE\SPI;..\HARDWARE\ICM42688;..\HARDWARE\MMC5603</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -419,6 +419,11 @@
               <FileName>spi.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\HARDWARE\SPI\spi.c</FilePath>
+            </File>
+            <File>
+              <FileName>mmc5603.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\MMC5603\mmc5603.c</FilePath>
             </File>
           </Files>
         </Group>

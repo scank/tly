@@ -1,0 +1,5 @@
+# 编译输出文件夹
+stm32f4-tly/OBJ/
+stm32f4-tly/USER/Template.uvguix.DZH
+stm32f4-tly/USER/Template.uvoptx
+stm32f4-tly/USER/Template.uvprojx

@@ -41,3 +41,4 @@
 ..\obj\main.o: ..\SYSTEM\sys\sys.h
 ..\obj\main.o: ..\SYSTEM\delay\delay.h
 ..\obj\main.o: ..\HARDWARE\LED\bsp_led.h
+..\obj\main.o: ..\HARDWARE\MMC5603\mmc5603.h
