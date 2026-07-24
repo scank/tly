@@ -336,7 +336,7 @@
               <MiscControls></MiscControls>
               <Define>STM32F40_41xxx,USE_STDPERIPH_DRIVER</Define>
               <Undefine></Undefine>
-              <IncludePath>..\CORE;..\SYSTEM\delay;..\SYSTEM\sys;..\SYSTEM\usart;..\USER;..\FWLIB\inc;..\HARDWARE\DS18B20;..\HARDWARE\LED;..\HARDWARE\IIC;..\HARDWARE\SPI;..\HARDWARE\ICM42688;..\HARDWARE\MMC5603</IncludePath>
+              <IncludePath>..\CORE;..\SYSTEM\delay;..\SYSTEM\sys;..\SYSTEM\usart;..\USER;..\FWLIB\inc;..\HARDWARE\DS18B20;..\HARDWARE\LED;..\HARDWARE\IIC;..\HARDWARE\SPI;..\HARDWARE\ICM42688;..\HARDWARE\MMC5603;..\HARDWARE\IMU</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -424,6 +424,16 @@
               <FileName>mmc5603.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\HARDWARE\MMC5603\mmc5603.c</FilePath>
+            </File>
+            <File>
+              <FileName>icm42688.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\ICM42688\icm42688.c</FilePath>
+            </File>
+            <File>
+              <FileName>imu.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\IMU\imu.c</FilePath>
             </File>
           </Files>
         </Group>

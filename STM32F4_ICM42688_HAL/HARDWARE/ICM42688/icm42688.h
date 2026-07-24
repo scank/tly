@@ -186,7 +186,7 @@ typedef struct {
   float y; /**< value from the y axis */
   float z; /**< value from the z axis */
 } icm42688RealData_t;
-#define	SPI_IMU_CS PAout(4)  //Ñ¡ÖĞIMU	
+#define	SPI_IMU_CS PAout(4)  //é€‰ä¸­IMU	
 //--------------------------------------------------------//
 int8_t bsp_Icm42688Init(void);
 int8_t bsp_IcmGetTemperature(int16_t* pTemp);

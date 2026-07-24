@@ -1,9 +1,7 @@
 ..\obj\main.o: main.c
-..\obj\main.o: D:\keil 5\ARM\ARMCC\Bin\..\include\stdlib.h
-..\obj\main.o: D:\keil 5\ARM\ARMCC\Bin\..\include\string.h
+..\obj\main.o: D:\keil 5\ARM\ARMCC\Bin\..\include\stdint.h
 ..\obj\main.o: stm32f4xx.h
 ..\obj\main.o: ..\CORE\core_cm4.h
-..\obj\main.o: D:\keil 5\ARM\ARMCC\Bin\..\include\stdint.h
 ..\obj\main.o: ..\CORE\core_cmInstr.h
 ..\obj\main.o: ..\CORE\core_cmFunc.h
 ..\obj\main.o: ..\CORE\core_cm4_simd.h
@@ -42,3 +40,4 @@
 ..\obj\main.o: ..\SYSTEM\delay\delay.h
 ..\obj\main.o: ..\HARDWARE\LED\bsp_led.h
 ..\obj\main.o: ..\HARDWARE\MMC5603\mmc5603.h
+..\obj\main.o: ..\HARDWARE\IMU\imu.h

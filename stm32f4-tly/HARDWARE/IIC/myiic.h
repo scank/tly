@@ -2,12 +2,12 @@
 #define __IOI2C_H
 #include "stm32f4xx.h"
 
-//IO¿Ú²Ù×÷ºê¶¨Òå
+//IOé™ï½†æ·æµ£æ»ƒç•¯ç€¹æ°«ç®Ÿ
 #define BITBAND(addr, bitnum) ((addr & 0xF0000000)+0x2000000+((addr &0xFFFFF)<<5)+(bitnum<<2)) 
 #define MEM_ADDR(addr)  *((volatile unsigned long  *)(addr)) 
 #define BIT_ADDR(addr, bitnum)   MEM_ADDR(BITBAND(addr, bitnum))  
 
-//IO¿ÚµØÖ·Ó³Éä
+//IOé™ï½…æ¹´é§â‚¬é„çŠ²çš 
 #define GPIOA_ODR_Addr    (GPIOA_BASE+20) //0x40020014
 #define GPIOB_ODR_Addr    (GPIOB_BASE+20) //0x40020414 
 #define GPIOC_ODR_Addr    (GPIOC_BASE+20) //0x40020814 
@@ -28,21 +28,21 @@
 #define GPIOH_IDR_Addr    (GPIOH_BASE+16) //0x40021C10 
 #define GPIOI_IDR_Addr    (GPIOI_BASE+16) //0x40022010 
 
-#define PCout(n)   BIT_ADDR(GPIOC_ODR_Addr,n)  //Êä³ö 
-#define PCin(n)    BIT_ADDR(GPIOC_IDR_Addr,n)  //ÊäÈë 
+#define PCout(n)   BIT_ADDR(GPIOC_ODR_Addr,n)  //æˆæ’³åš­ 
+#define PCin(n)    BIT_ADDR(GPIOC_IDR_Addr,n)  //æˆæ’³å† 
 
-#define PBout(n)   BIT_ADDR(GPIOB_ODR_Addr,n)  //Êä³ö 
-#define PBin(n)    BIT_ADDR(GPIOB_IDR_Addr,n)  //ÊäÈë 
+#define PBout(n)   BIT_ADDR(GPIOB_ODR_Addr,n)  //æˆæ’³åš­ 
+#define PBin(n)    BIT_ADDR(GPIOB_IDR_Addr,n)  //æˆæ’³å† 
    	   		   
-//IO·½ÏòÉèÖÃ
+//IOé‚ç‘°æ‚œç’å‰§ç–†
 #define SDA_IN()  {GPIOB->MODER &= ~(3 << (11 * 2));}  // (MODER bit = 00)
 #define SDA_OUT() {GPIOB->MODER &= ~(3 << (11 * 2)); GPIOB->MODER |= (1 << (11 * 2));}// (MODER bit = 01)
 
 
-//IO²Ù×÷º¯Êı	 
+//IOé¿å¶„ç¶”é‘èŠ¥æšŸ	 
 #define IIC_SCL    PBout(10) //SCL
 #define IIC_SDA    PBout(11) //SDA	 
-#define READ_SDA   PBin(11)  //ÊäÈëSDA 
+#define READ_SDA   PBin(11)  //æˆæ’³å†SDA 
 
 
 /************other iic************************/
@@ -75,21 +75,21 @@
 #define SDA_read      GPIOB->IDR  & GPIO_Pin_11 /* GPIO_ReadInputDataBit(GPIOB , GPIO_Pin_11) */
 
 
-//0±íÊ¾Ğ´
+//0ç›ã„§ãšéï¿½
 #define	I2C_Direction_Trans   0
-//£±±íÊ¾¶Á
+//é”›æˆ£ã€ƒç»€é¸¿î‡°
 #define	I2C_Direction_Rec      1	 
 /************other iic end***********************************/
 
-//IICËùÓĞ²Ù×÷º¯Êı
-void IIC_Init(void);                //³õÊ¼»¯IICµÄIO¿Ú				 
-void IIC_Start(void);				//·¢ËÍIIC¿ªÊ¼ĞÅºÅ
-void IIC_Stop(void);	  			//·¢ËÍIICÍ£Ö¹ĞÅºÅ
-void IIC_Send_Byte(u8 txd);			//IIC·¢ËÍÒ»¸ö×Ö½Ú
-u8 IIC_Read_Byte(unsigned char ack);//IIC¶ÁÈ¡Ò»¸ö×Ö½Ú
-u8 IIC_Wait_Ack(void); 				//IICµÈ´ıACKĞÅºÅ
-void IIC_Ack(void);					//IIC·¢ËÍACKĞÅºÅ
-void IIC_NAck(void);				//IIC²»·¢ËÍACKĞÅºÅ
+//IICéµâ‚¬éˆå¤‹æ·æµ£æ»ƒåš±éï¿½
+void IIC_Init(void);                //é’æ¿†îé–æœ“ICé¨å‡¦Oé™ï¿½				 
+void IIC_Start(void);				//é™æˆ¦â‚¬ä¸¡ICå¯®â‚¬æ¿®å¬©ä¿Šé™ï¿½
+void IIC_Stop(void);	  			//é™æˆ¦â‚¬ä¸¡ICé‹æ»„î„›æ·‡â€³å½¿
+void IIC_Send_Byte(u8 txd);			//IICé™æˆ¦â‚¬ä½·ç«´æ¶“î„ç“§é‘ºï¿½
+u8 IIC_Read_Byte(unsigned char ack);//IICç’‡è¯²å½‡æ¶“â‚¬æ¶“î„ç“§é‘ºï¿½
+u8 IIC_Wait_Ack(void); 				//IICç»›å¤Šç·ŸACKæ·‡â€³å½¿
+void IIC_Ack(void);					//IICé™æˆ¦â‚¬ä¸„CKæ·‡â€³å½¿
+void IIC_NAck(void);				//IICæ¶“å¶…å½‚é–«ä¸„CKæ·‡â€³å½¿
 
 void IIC_Write_One_Byte(u8 daddr,u8 addr,u8 data);
 u8 IIC_Read_One_Byte(u8 daddr,u8 addr);	 

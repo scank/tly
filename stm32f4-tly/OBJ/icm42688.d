@@ -1,7 +1,6 @@
 ..\obj\icm42688.o: ..\HARDWARE\ICM42688\icm42688.c
 ..\obj\icm42688.o: ..\HARDWARE\ICM42688\icm42688.h
 ..\obj\icm42688.o: D:\keil 5\ARM\ARMCC\Bin\..\include\stdint.h
-..\obj\icm42688.o: ..\SYSTEM\delay\delay.h
 ..\obj\icm42688.o: ..\SYSTEM\sys\sys.h
 ..\obj\icm42688.o: ..\USER\stm32f4xx.h
 ..\obj\icm42688.o: ..\CORE\core_cm4.h
@@ -37,5 +36,5 @@
 ..\obj\icm42688.o: ..\FWLIB\inc\stm32f4xx_dac.h
 ..\obj\icm42688.o: ..\FWLIB\inc\stm32f4xx_dcmi.h
 ..\obj\icm42688.o: ..\FWLIB\inc\stm32f4xx_fsmc.h
-..\obj\icm42688.o: ..\SYSTEM\usart\usart.h
-..\obj\icm42688.o: D:\keil 5\ARM\ARMCC\Bin\..\include\stdio.h
+..\obj\icm42688.o: ..\SYSTEM\delay\delay.h
+..\obj\icm42688.o: ..\HARDWARE\SPI\spi.h
