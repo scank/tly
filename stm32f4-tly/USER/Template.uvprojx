@@ -336,7 +336,7 @@
               <MiscControls></MiscControls>
               <Define>STM32F40_41xxx,USE_STDPERIPH_DRIVER</Define>
               <Undefine></Undefine>
-              <IncludePath>..\CORE;..\SYSTEM\delay;..\SYSTEM\sys;..\SYSTEM\usart;..\USER;..\FWLIB\inc;..\HARDWARE\DS18B20;..\HARDWARE\LED;..\HARDWARE\IIC;..\HARDWARE\SPI;..\HARDWARE\ICM42688;..\HARDWARE\MMC5603;..\HARDWARE\IMU</IncludePath>
+              <IncludePath>..\CORE;..\SYSTEM\delay;..\SYSTEM\sys;..\SYSTEM\usart;..\USER;..\FWLIB\inc;..\HARDWARE\DS18B20;..\HARDWARE\LED;..\HARDWARE\IIC;..\HARDWARE\SPI;..\HARDWARE\ICM42688;..\HARDWARE\MMC5603;..\HARDWARE\IMU;..\SOFTWARE\TIMER</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -439,6 +439,13 @@
         </Group>
         <Group>
           <GroupName>SOFTWARE</GroupName>
+          <Files>
+            <File>
+              <FileName>timer.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\SOFTWARE\TIMER\timer.c</FilePath>
+            </File>
+          </Files>
         </Group>
         <Group>
           <GroupName>SYSTEM</GroupName>

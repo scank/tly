@@ -41,3 +41,4 @@
 ..\obj\main.o: ..\HARDWARE\LED\bsp_led.h
 ..\obj\main.o: ..\HARDWARE\MMC5603\mmc5603.h
 ..\obj\main.o: ..\HARDWARE\IMU\imu.h
+..\obj\main.o: ..\SOFTWARE\TIMER\timer.h

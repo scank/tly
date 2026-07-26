@@ -3,3 +3,7 @@ stm32f4-tly/OBJ/
 stm32f4-tly/USER/Template.uvguix.DZH
 stm32f4-tly/USER/Template.uvoptx
 stm32f4-tly/USER/Template.uvprojx
+mpu6050(I2C旁路模式)_QMC5883P(KF优化yaw)
+IMU_Kalman-filter_MATLAB
+qmc5883l_compass
+
